@@ -15,7 +15,7 @@ Ti risvegli in un sotterraneo completamente buio con una torcia davanti a te per
 - Una **chiavetta USB**
 
 ## Installazione su PS4
-1. Scarica il file `.pkg` del gioco (dalla sezione *Releases* del repository).
+1. Scarica il file `.pkg` del gioco (dalla sezione *Releases - Gioco* del repository).
 2. Copia il file `.pkg` sulla chiavetta USB.
 3. Inserisci la chiavetta nella PS4.
 4. Installa il pacchetto `.pkg` dalla console e avvia il gioco.
