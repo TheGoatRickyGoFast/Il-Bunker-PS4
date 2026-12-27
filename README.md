@@ -9,7 +9,7 @@ Avventura horror in prima persona nata per console PS4 (pacchetto installabile d
 
 ### Scheda rapida
 - **Versione:** 6.00
-- **Inquadratura:** soggettiva
+- **Inquadratura:** prima persona
 - **Aspetto:** stile retrò a pixel
 - **Testi:** solo in italiano
 - **Ambientazione:** ti svegli al buio con una luce davanti e cerchi oggetti utili per uscire
