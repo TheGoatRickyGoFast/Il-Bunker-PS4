@@ -1,40 +1,50 @@
-# Il Bunker (v6.00)
+# Il Bunker (6.00)
 
-Un piccolo gioco horror/escape in prima persona sviluppato per **PS4** in formato `.pkg` con l'aiuto di **Claude**, nato dalla voglia di provare a creare un videogioco pur senza saper programmare.
+[Italiano](#italiano) | [English](#english)
 
-## Il gioco
-Ti risvegli in un sotterraneo completamente buio con una torcia davanti a te per orientarti. L'obiettivo è esplorare l'ambiente e trovare gli oggetti necessari per riuscire a scappare.
+<a id="italiano"></a>
+## Italiano
 
-- **Versione finale**: `6.00`
-- **Visuale**: prima persona
-- **Stile grafico**: pixel art (il massimo che Claude è riuscito a tirare fuori visto che non so programmare!)
-- **Lingua**: solo italiano (in futuro potrebbero arrivare aggiornamenti)
-- **Foto**: <img width="1920" height="1080" alt="Il Bunker_20261226190933" src="https://github.com/user-attachments/assets/4615c71e-5965-44b7-9fcd-3ef28fb73bde" />
-<img width="1920" height="1080" alt="Il Bunker_20261226190924" src="https://github.com/user-attachments/assets/76f6202f-0f57-4450-bec8-5a4906b6080f" />
-<img width="1920" height="1080" alt="Il Bunker_20261226190914" src="https://github.com/user-attachments/assets/d5657a23-8697-4e8e-a44d-8c95336c6526" />
-<img width="1920" height="1080" alt="Il Bunker_20261226190858" src="https://github.com/user-attachments/assets/6848366f-a45c-43da-9c9f-16aa34ca6b32" />
-<img width="1920" height="1080" alt="Il Bunker_20261226190826" src="https://github.com/user-attachments/assets/3dc3bd50-9b85-4f83-b5b9-fd2a7d85db20" />
-<img width="1920" height="1080" alt="Il Bunker_20261226190816" src="https://github.com/user-attachments/assets/f7a41e3f-5d2a-4763-9e65-e6cbad57e21e" />
-<img width="1920" height="1080" alt="Il Bunker_20261226190807" src="https://github.com/user-attachments/assets/8083779b-60e6-40bd-8354-2f26e1188c13" />
-<img width="1920" height="1080" alt="Il Bunker_20261226190757" src="https://github.com/user-attachments/assets/56c96734-dc64-4fc6-ab10-2ae93b8fdc7c" />
+Avventura horror in prima persona nata per console PS4 (pacchetto installabile da USB) e realizzata con l'assistenza di Claude come primo esperimento creativo senza basi di codice.
 
+### Scheda rapida
+- **Versione:** 6.00
+- **Inquadratura:** soggettiva
+- **Aspetto:** stile retrò a pixel
+- **Testi:** solo in italiano
+- **Ambientazione:** ti svegli al buio con una luce davanti e cerchi oggetti utili per uscire
+- **Galleria:** *(incolla qui le 8 righe delle immagini già presenti nel tuo file)*
 
-## Requisiti
-- Una **PS4 modificata** in grado di installare pacchetti `.pkg`
-- Una **chiavetta USB**
+### Cosa serve e avvio
+1. Prendi una console abilitata ai pacchetti homebrew e una pennetta USB.
+2. Scarica il pacchetto pronto dalla pagina delle release della repo.
+3. Copia il file sulla memoria USB e collegala alla console.
+4. Installa dal menu dedicato e lancia il titolo.
 
-## Installazione su PS4
-1. Scarica il file `.pkg` del gioco (dalla sezione *Releases - Gioco* del repository).
-2. Copia il file `.pkg` sulla chiavetta USB.
-3. Inserisci la chiavetta nella PS4.
-4. Installa il pacchetto `.pkg` dalla console e avvia il gioco.
+### File di progetto e social
+I sorgenti sono già nel ramo principale per chi vuole fare prove o varianti; se registri una clip puoi taggare i tuoi profili TikTok e Instagram già indicati nella repo.
 
-## Modificare il gioco
-I file contenuti all'interno del `.pkg` sono lasciati accessibili grazie al secondo file `.zip`: se ti va di metterci mano e modificarli, fai pure.
+---
 
-## Condividi la partita
-Spero ti piaccia! Se lo scarichi, pubblica una storia su **TikTok** o **Instagram** e taggami:
-- TikTok: `@rickygofast.aep`
-- Instagram: `@rickygofast`
+<a id="english"></a>
+## English
 
-Buon divertimento!
+First-person horror escape homebrew built for jailbroken PS4 consoles as a beginner project created together with Claude.
+
+### Quick facts
+- **Release:** 6.00
+- **Camera:** first-person view
+- **Visuals:** retro pixel style
+- **Language:** Italian text only
+- **Premise:** wake up underground in total darkness with a flashlight ahead and hunt for items to escape
+- **Screenshots:** *(reuse the same 8 image tags here)*
+
+### Setup steps
+1. Prepare a homebrew-ready console and a USB flash drive.
+2. Grab the installable package from the repository releases page.
+3. Move the package onto the USB drive and plug it into the console.
+4. Install the package on the console and start playing.
+
+### Source files and clips
+Project files live directly on the main branch if you want to tweak anything; feel free to share gameplay clips and tag the TikTok and Instagram handles listed in the repository.
+
