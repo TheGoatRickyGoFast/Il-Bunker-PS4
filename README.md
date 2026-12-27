@@ -1,4 +1,4 @@
-# Il Bunker (6.00)
+# Il Bunker (7.01)
 
 [Italiano](#italiano) | [English](#english)
 
@@ -8,7 +8,7 @@
 Avventura horror in prima persona nata per console PS4 (pacchetto installabile da USB) e realizzata con l'assistenza di Claude come primo esperimento creativo senza basi di codice.
 
 ### Scheda rapida
-- **Versione:** 6.00
+- **Versione:** 7.01
 - **Inquadratura:** prima persona
 - **Aspetto:** stile retrò a pixel
 - **Testi:** solo in italiano
@@ -40,7 +40,7 @@ I sorgenti sono già nel ramo principale per chi vuole fare prove o varianti; se
 First-person horror escape homebrew built for jailbroken PS4 consoles as a beginner project created together with Claude.
 
 ### Quick facts
-- **Release:** 6.00
+- **Release:** 7.01
 - **Camera:** first-person view
 - **Visuals:** retro pixel style
 - **Language:** Italian text only
