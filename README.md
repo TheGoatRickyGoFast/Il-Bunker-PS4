@@ -24,13 +24,13 @@ Avventura horror in prima persona nata per console PS4 (pacchetto installabile d
 <img width="533" height="300" alt="8" src="https://github.com/user-attachments/assets/1c88e3c3-e789-49c3-94a0-9b30b04b4af9" />
 
 ### Cosa serve e avvio
-1. Prendi una console abilitata ai pacchetti homebrew e una pennetta USB.
-2. Scarica il pacchetto pronto dalla pagina delle release della repo.
+1. Prendi una console **PS4 modificata** in grado di leggere file .pkg e una pennetta USB.
+2. Scarica il pacchetto .pkg pronto dalla pagina delle release della repo.
 3. Copia il file sulla memoria USB e collegala alla console.
 4. Installa dal menu dedicato e lancia il titolo.
 
 ### File di progetto e social
-I sorgenti sono già nel ramo principale per chi vuole fare prove o varianti; se registri una clip puoi taggare i tuoi profili TikTok e Instagram già indicati nella repo.
+I sorgenti sono già nel ramo principale per chi vuole fare prove o varianti; se registri una clip puoi taggarmi su tiktok (@rickygofast.aep) o instagram (@rickygofast)
 
 ---
 
@@ -48,11 +48,10 @@ First-person horror escape homebrew built for jailbroken PS4 consoles as a begin
 - **Screenshots:** View them in the Italian section
 
 ### Setup steps
-1. Prepare a homebrew-ready console and a USB flash drive.
-2. Grab the installable package from the repository releases page.
-3. Move the package onto the USB drive and plug it into the console.
-4. Install the package on the console and start playing.
+1. Get a **modded PS4 console** capable of reading .pkg files, along with a USB flash drive.
+2. Download the ready-to-use .pkg package from the repository's releases page.
+3. Copy the file onto the USB drive and connect it to the console.
+4. Install it via the dedicated menu and launch the title.
 
 ### Source files and clips
-Project files live directly on the main branch if you want to tweak anything; feel free to share gameplay clips and tag the TikTok and Instagram handles listed in the repository.
-
+The source files are already in the main branch for anyone who wants to experiment or create variations; if you record a clip, you can tag me on TikTok (@rickygofast.aep) or Instagram (@rickygofast).
