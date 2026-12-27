@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/e00b4346-bc88-4584-b239-6aefdc1b7dd9
 4. Installa dal menu dedicato e lancia il titolo.
 
 ### AVVISO IMPORTANTE
-se hai già installato una versione precedente, non aggiornarla sovrascrivendola con la nuova. Disinstalla o elimina prima la versione vecchia, poi installa quella nuova da zero.
+Se hai già installato una versione precedente, clicca su "si" quanto ti chiede se vuoi scaricare il file contente l'aggiornamento/gioco, in modo che l'aggiormento verrà applicato. Oppure disinstalla la vecchia versione e scarica il nuovo gioco. Ora si che sei pronto per giocare!
 
 ### File di progetto e social
 I sorgenti sono già nel ramo principale per chi vuole fare prove o varianti; se registri una clip puoi taggarmi su tiktok (@rickygofast.aep) o instagram (@rickygofast)
@@ -63,7 +63,7 @@ First-person horror escape homebrew built for jailbroken PS4 consoles as a begin
 4. Install it via the dedicated menu and launch the title.
 
 ### IMPORTANT NOTICE
-If you have already installed a previous version, do not update it by overwriting it with the new one. Uninstall or delete the old version first, then install the new one from scratch.
+If you have already installed a previous version, click "yes" when prompted to download the file containing the update/game, so that the update can be applied. Alternatively, uninstall the old version and download the new game. Now you're all set to play!
 
 ### Source files and clips
 The source files are already in the main branch for anyone who wants to experiment or create variations; if you record a clip, you can tag me on TikTok (@rickygofast.aep) or Instagram (@rickygofast).
