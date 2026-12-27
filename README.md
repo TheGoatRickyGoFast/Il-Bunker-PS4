@@ -10,7 +10,7 @@ Avventura horror in prima persona nata per console PS4 (pacchetto installabile d
 ### Scheda rapida
 - **Versione:** 7.01
 - **Inquadratura:** prima persona
-- **Aspetto:** stile retrò a pixel
+- **Aspetto:** stile retrò
 - **Testi:** solo in italiano
 - **Ambientazione:** ti svegli al buio con una luce davanti e cerchi oggetti utili per uscire
 - **Galleria:**
@@ -51,7 +51,7 @@ First-person horror escape homebrew built for jailbroken PS4 consoles as a begin
 ### Quick facts
 - **Release:** 7.01
 - **Camera:** first-person view
-- **Visuals:** retro pixel style
+- **Visuals:** retro style
 - **Language:** Italian text only
 - **Premise:** wake up underground in total darkness with a flashlight ahead and hunt for items to escape
 - **Screenshots:** View them in the Italian section
